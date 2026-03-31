@@ -1,0 +1,16 @@
+{
+  "name": "socialpulse-server",
+  "version": "1.0.0",
+  "description": "SocialPulse AI — AI Social Media Post Generator",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "@google/generative-ai": "^0.21.0"
+  }
+}
