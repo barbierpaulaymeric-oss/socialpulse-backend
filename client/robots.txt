@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://socialpulse-backend.onrender.com/sitemap.xml
